@@ -1,4 +1,4 @@
-=== Jupyter presentation ===
+#Jupyter presentation
 
 I had a Raspberry Pi Zero 2 W with a 128GB sd card to play with.  I burned the card with the latest Raspberry Pi OS.
 
