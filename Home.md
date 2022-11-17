@@ -14,3 +14,23 @@ sudo pip3 install cffi
 pip3 install jupyterlab
 
   * lots of stuff gets downloaded, go have  a coffee
+
+after that's done:
+
+  jupyter lab
+
+on my distro, a web page opens up automatically: localhost:8888/lab
+
+Jupyter's name comes from an amalgamation of Julia + Python + R
+
+It was built to do data science work
+
+I pulled some data to work with from here:
+
+  https://services.pacificclimate.org/met-data-portal-pcds/app/
+
+I chose a station in Langford that does semi-daily temperature measurements, and downloaded the dataset as a csv.
+
+CSV's are easy to make, ie your esp32 can send BME280 data to your Raspberry Pi, then you save the incoming data in a comma separated file.
+
+
