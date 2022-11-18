@@ -33,4 +33,6 @@ I chose a station in Langford that does semi-daily temperature measurements, and
 
 CSV's are easy to make, ie your esp32 can send BME280 data to your Raspberry Pi, then you save the incoming data in a comma separated file.
 
+We'll also use some more Python libraries:
 
+pip3 install matplotlib, numpy, pandas, seaborn
