@@ -41,4 +41,6 @@ Pandas helps us deal with data sets (listing, cleaning, formatting) while matplo
 
 Numpy is required by pandas (not sure if pandas would install numpy automatically)
 
+https://jupyterlab.readthedocs.io/en/stable/user/commands.html
+
 
