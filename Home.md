@@ -36,3 +36,9 @@ CSV's are easy to make, ie your esp32 can send BME280 data to your Raspberry Pi,
 We'll also use some more Python libraries:
 
 pip3 install matplotlib, numpy, pandas, seaborn
+
+Pandas helps us deal with data sets (listing, cleaning, formatting) while matplotlib helps us plot the data
+
+Numpy is required by pandas (not sure if pandas would install numpy automatically)
+
+
