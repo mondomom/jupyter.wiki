@@ -49,8 +49,9 @@ https://www.w3schools.com/python/pandas/pandas_plotting.asp (good pandas tutoria
 
 **From Laptop**
 cd ~/.ssh
+ * generate ssh key
 
-`ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+`ssh-keygen -t rsa -b 4096 -C "ldpalmer@shaw.ca"`
 
 `exec ssh-agent bash`
  * add private key to ssh-agent
