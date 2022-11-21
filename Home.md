@@ -45,4 +45,6 @@ https://jupyterlab.readthedocs.io/en/stable/user/commands.html (good information
 
 https://www.w3schools.com/python/pandas/pandas_plotting.asp (good pandas tutorial)
 
+## Set up github to accept ''git push''
+
 
