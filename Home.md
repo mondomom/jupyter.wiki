@@ -47,4 +47,7 @@ https://www.w3schools.com/python/pandas/pandas_plotting.asp (good pandas tutoria
 
 ## Set up github to accept ''git push''
 
-
+**From Laptop**
+cd ~/.ssh
+`ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+`exec ssh-agent bash`
