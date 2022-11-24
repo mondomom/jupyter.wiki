@@ -1,17 +1,17 @@
 # Jupyter presentation
 
-I had a Raspberry Pi Zero 2 W with a 128GB sd card to play with.  I burned the card with the latest Raspberry Pi OS.
+## Intro
 
-Step 1:  install Jupyter/JupyterLab on Rasperry Pi OS
+ * JupyterLab is a web-based environment for building and coding.  
+
+Note:  Jupyter lab will run on a Raspberry Pi, but I found the performance was poor.
+
+Step 1:  install Jupyter/JupyterLab 
 on my distro, python3-pip was already installed
 
-sudo pip3 install setuptools
+sudo pip install setuptools
 
-sudo apt install libffi-dev
-
-sudo pip3 install cffi
-
-pip3 install jupyterlab
+pip install jupyterlab
 
   * lots of stuff gets downloaded, go have  a coffee
 
@@ -35,7 +35,7 @@ CSV's are easy to make, ie your esp32 can send BME280 data to your Raspberry Pi,
 
 We'll also use some more Python libraries:
 
-pip3 install matplotlib, pandas
+pip install matplotlib, pandas
 
 Pandas helps us deal with data sets (listing, cleaning, formatting) while matplotlib helps us plot the data
 
@@ -44,6 +44,8 @@ Numpy is required by pandas but it gets installed automatically.
 https://jupyterlab.readthedocs.io/en/stable/user/commands.html (good information here)
 
 https://www.w3schools.com/python/pandas/pandas_plotting.asp (good pandas tutorial)
+
+
 
 ## Set up github to accept ''git push''
 
