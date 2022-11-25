@@ -26,9 +26,6 @@ pip install jupyterlab
 
   * lots of stuff gets downloaded, go have  a coffee
 
-after that's done:
-
-  jupyter lab
 
 on my distro, a web page opens up automatically: localhost:8888/lab
 
@@ -56,6 +53,9 @@ https://jupyterlab.readthedocs.io/en/stable/user/commands.html (good information
 
 https://www.w3schools.com/python/pandas/pandas_plotting.asp (good pandas tutorial)
 
+Time to start JupyterLab
+
+  jupyter lab
 
 
 ## Set up github to accept ''git push''
