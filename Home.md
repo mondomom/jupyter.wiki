@@ -6,10 +6,21 @@
 
 Note:  Jupyter lab will run on a Raspberry Pi, but I found the performance was poor.
 
-Step 1:  install Jupyter/JupyterLab 
-on my distro, python3-pip was already installed
+It is recommended to run Python in a virtual environment.  One big advantage in a multi user environment is that you don't need sudo access.  It can also mean that the setup is "portable", and that you can run different versions of packages without them interfering with each other.
 
-sudo pip install setuptools
+mkdir ~/Jupyter
+
+cd ~/Jupyter
+
+python -m venv python_jupyter (you can call it anything you like)
+
+source python_jupyter/bin/activate
+
+Note:  type deactivate when you're done.
+
+ ## Install JupyterLab, etc
+Step 1:  install Jupyter/JupyterLab 
+on my distro, python-pip was already installed
 
 pip install jupyterlab
 
