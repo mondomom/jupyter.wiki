@@ -43,7 +43,7 @@ CSV's are easy to make, ie your esp32 can send BME280 data to your Raspberry Pi,
 
 We'll also use some more Python libraries:
 
-pip install matplotlib, pandas
+pip install pandas matplotlib
 
 Pandas helps us deal with data sets (listing, cleaning, formatting) while matplotlib helps us plot the data
 
